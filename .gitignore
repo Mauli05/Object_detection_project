@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model weights (downloaded automatically by ultralytics)
+*.pt
+*.onnx
+
+# Detection outputs
+outputs/
+runs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

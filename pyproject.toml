@@ -1,0 +1,26 @@
+[project]
+name = "object-detector"
+version = "0.1.0"
+description = "Small YOLOv8-based object detection CLI"
+requires-python = ">=3.9"
+dependencies = [
+    "ultralytics>=8.3,<9",
+    "opencv-python-headless>=4.8",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+detect = "object_detector.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["object_detector"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: runs the real YOLOv8 model (downloads weights on first run)",
+]
